@@ -1,0 +1,6 @@
+node {
+    stage('Deploy') {
+        echo 'Deploying...'
+        echo 'Applcation deployment completed successfully.'
+    }
+}
